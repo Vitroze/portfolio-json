@@ -984,6 +984,18 @@
           "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio-6.png"
         }
       ]
+    },
+    {
+      "title": "GTACity - Television",
+      "languages": [
+        "glua"
+      ],
+      "description": {
+        "en": "Plays a video on all configured TV screens. This was used for the Zombie event.\n\nThis addon belongs to GTACity RP.",
+        "fr": "Diffuse une vidéo sur tous les écrans de télévisions configurés. Celui-ci était utilisé pour l'event Zombie.\n\nCette addon appartient à GTACity RP."
+      },
+      "link": null,
+      "media": []
     }
   ]
 }
