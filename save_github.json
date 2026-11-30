@@ -868,6 +868,18 @@
       ]
     },
     {
+      "title": "Extension - No PUB",
+      "languages": [
+        "js"
+      ],
+      "description": {
+        "en": "Allows you to skip ads on YouTube and MyCanal.",
+        "fr": "Permet de passer les pubs sur Youtube et sur MyCanal."
+      },
+      "link": "https://github.com/Vitroze/no_pub",
+      "media": []
+    },
+    {
       "title": "PDF Combiner",
       "languages": [
         "python"
