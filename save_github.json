@@ -996,6 +996,18 @@
       },
       "link": null,
       "media": []
+    },
+    {
+      "title": "Configuration Cisco",
+      "languages": [
+        "python"
+      ],
+      "description": {
+        "en": "Permet de copier des lignes de commandes de configurations basiques de CISCO de manière efficace et rapide.",
+        "fr": "Allows you to copy command lines from basic Cisco configurations quickly and efficiently."
+      },
+      "link": "https://github.com/Vitroze/CiscoConfiguration/",
+      "media": []
     }
   ]
 }
