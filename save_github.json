@@ -831,6 +831,24 @@
           "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio.png"
         }
       ]
+    },
+    {
+      "title": "Portfolio",
+      "languages": [
+        "js",
+        "html_css"
+      ],
+      "description": {
+        "en": "Current website.",
+        "fr": "Site actuel."
+      },
+      "link": "https://github.com/Vitroze/portfolio",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio-2.png"
+        }
+      ]
     }
   ]
 }
