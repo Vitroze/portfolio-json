@@ -800,6 +800,18 @@
           "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/extension-gtacity-restart-2.png"
         }
       ]
+    },
+    {
+      "title": "PDF Combiner",
+      "languages": [
+        "python"
+      ],
+      "description": {
+        "en": "Allows you to combine multiple PDF files into one.",
+        "fr": "Permet de combiner plusieurs ficheirs PDF en un."
+      },
+      "link": "https://github.com/Vitroze/pdf_combine",
+      "media": []
     }
   ]
 }
