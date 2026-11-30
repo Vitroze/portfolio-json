@@ -925,6 +925,19 @@
       },
       "link": "https://github.com/Vitroze/agriculture_api",
       "media": []
+    },
+    {
+      "title": "Flag Quiz",
+      "languages": [
+        "html_css",
+        "js"
+      ],
+      "description": {
+        "en": "School Project: Geography Quiz on Countries and Flags",
+        "fr": "Projet scolaire ; Quiz géographique sur les pays et drapeaux"
+      },
+      "link": "https://github.com/Vitroze/FlagGuess",
+      "media": []
     }
   ]
 }
