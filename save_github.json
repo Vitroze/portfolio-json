@@ -874,7 +874,43 @@
         "en": "Wave Game Created for a School Project (VERSION 2)",
         "fr": "Jeu de la vague crée pour un projet scolaire (VERSION 2)"
       },
-      "link": "https://github.com/Vitroze/JeuVague",
+      "link": "https://github.com/Vitroze/jeu_vague",
+      "media": []
+    },
+    {
+      "title": "Trello to Google Sheets",
+      "languages": [
+        "python"
+      ],
+      "description": {
+        "en": "Automatically sync to Google Sheets when a new Trello card is added",
+        "fr": "Syncronisation automatique vers Google Sheets lorsqu'il a une nouvelle carte trello ajouter."
+      },
+      "link": "https://github.com/Vitroze/googlesheet_trello",
+      "media": []
+    },
+    {
+      "title": "Nanos Lua Refresh",
+      "languages": [
+        "glua"
+      ],
+      "description": {
+        "en": "Allows you to refresh the Lua code via a VSCode extension directly on the Nanos local server.",
+        "fr": "Permet de rafraichir le code Lua via une extension VSCode directement sur le serveur local de Nanos."
+      },
+      "link": "https://github.com/Vitroze/nanos_lua_refresh",
+      "media": []
+    },
+    {
+      "title": "Benchmark GLua",
+      "languages": [
+        "glua"
+      ],
+      "description": {
+        "en": "Benchmark code that lets you see execution speed and memory usage. It also allows you to compare two functions.",
+        "fr": "Code benchmark qui permet de voir sa vitesse d'éxecution, sa consommation de mémoire. Il permet également de comparer deux fonctions."
+      },
+      "link": "https://github.com/Vitroze/benchmark_glua",
       "media": []
     }
   ]
