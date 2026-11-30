@@ -159,6 +159,43 @@
   },
   "projects": [
     {
+      "title": "Portfolio",
+      "languages": [
+        "js",
+        "html_css"
+      ],
+      "description": {
+        "en": "Current website.",
+        "fr": "Site actuel."
+      },
+      "link": "https://github.com/Vitroze/portfolio",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio-2.png"
+        }
+      ]
+    },
+    {
+      "title": "Portfolio Editor",
+      "languages": [
+        "js",
+        "html_css",
+        "git"
+      ],
+      "description": {
+        "en": "Portfolio edition: www.vitroze-dev.fr. This allows you to dynamically update information without redeploying via code.",
+        "fr": "Edition pour le portfolio : www.vitroze-dev.fr. Cela permet de modifier des informations de façon dynamique sans redéployer via du code."
+      },
+      "link": null,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio.png"
+        }
+      ]
+    },
+    {
       "title": "Vehicle Customizer",
       "languages": [
         "glua"
@@ -811,56 +848,6 @@
         "fr": "Permet de combiner plusieurs ficheirs PDF en un."
       },
       "link": "https://github.com/Vitroze/pdf_combine",
-      "media": []
-    },
-    {
-      "title": "Portfolio Editor",
-      "languages": [
-        "js",
-        "html_css",
-        "git"
-      ],
-      "description": {
-        "en": "Portfolio edition: www.vitroze-dev.fr. This allows you to dynamically update information without redeploying via code.",
-        "fr": "Edition pour le portfolio : www.vitroze-dev.fr. Cela permet de modifier des informations de façon dynamique sans redéployer via du code."
-      },
-      "link": null,
-      "media": [
-        {
-          "type": "image",
-          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio.png"
-        }
-      ]
-    },
-    {
-      "title": "Portfolio",
-      "languages": [
-        "js",
-        "html_css"
-      ],
-      "description": {
-        "en": "Current website.",
-        "fr": "Site actuel."
-      },
-      "link": "https://github.com/Vitroze/portfolio",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio-2.png"
-        }
-      ]
-    },
-    {
-      "title": "Wave Game 1",
-      "languages": [
-        "python",
-        "mongodb"
-      ],
-      "description": {
-        "en": "Wave Game Created for a School Project (VERSION 2)",
-        "fr": "Jeu de la vague crée pour un projet scolaire (VERSION 2)"
-      },
-      "link": "https://github.com/Vitroze/jeu_vague",
       "media": []
     },
     {
