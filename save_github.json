@@ -851,6 +851,23 @@
       ]
     },
     {
+      "title": "Extension  - MDT Auto Presence",
+      "languages": [
+        "js"
+      ],
+      "description": {
+        "en": "Automatically fills in the “Deputies' Attendance” section when creating an RHS on the MDT GtaCityRP.",
+        "fr": "Remplit automatiquement la partie Présence des adjoints lors de la rédaction d'un RHS sur le MDT GtaCityRP."
+      },
+      "link": "https://github.com/Vitroze/extension_mdt_auto_presence",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/extension_mdt.png"
+        }
+      ]
+    },
+    {
       "title": "PDF Combiner",
       "languages": [
         "python"
