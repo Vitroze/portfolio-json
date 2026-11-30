@@ -912,6 +912,19 @@
       },
       "link": "https://github.com/Vitroze/benchmark_glua",
       "media": []
+    },
+    {
+      "title": "API Agriculture",
+      "languages": [
+        "python",
+        "sql"
+      ],
+      "description": {
+        "en": "A school project that connects a mobile app we created to an agriculture API.\n\nFramework DataBase : AirTable",
+        "fr": "Projet scolaire qui permet de relier une application mobile créer par nous a une API Agriculture.\n\nFramework base de donnée : AirTable"
+      },
+      "link": "https://github.com/Vitroze/agriculture_api",
+      "media": []
     }
   ]
 }
