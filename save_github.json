@@ -849,6 +849,20 @@
           "url": "https://raw.githubusercontent.com/Vitroze/portfolio-json/main/resource/editor-portfolio-2.png"
         }
       ]
+    },
+    {
+      "title": "Wave Game 2",
+      "languages": [
+        "python",
+        "sql",
+        "mongodb"
+      ],
+      "description": {
+        "en": "Wave Game Created for a School Project (VERSION 2)",
+        "fr": "Jeu de la vague crée pour un projet scolaire (VERSION 2)"
+      },
+      "link": "https://github.com/Vitroze/jeu_vague_v2",
+      "media": []
     }
   ]
 }
