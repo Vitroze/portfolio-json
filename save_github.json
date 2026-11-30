@@ -863,6 +863,19 @@
       },
       "link": "https://github.com/Vitroze/jeu_vague_v2",
       "media": []
+    },
+    {
+      "title": "Wave Game 1",
+      "languages": [
+        "python",
+        "mongodb"
+      ],
+      "description": {
+        "en": "Wave Game Created for a School Project (VERSION 2)",
+        "fr": "Jeu de la vague crée pour un projet scolaire (VERSION 2)"
+      },
+      "link": "https://github.com/Vitroze/jeu_vague",
+      "media": []
     }
   ]
 }
