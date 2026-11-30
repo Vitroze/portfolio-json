@@ -201,8 +201,8 @@
         "glua"
       ],
       "description": {
-        "en": "SNTE is a preventive security script against the use of exploit menu on your server. , originally imagined by Meepen and then completely recoded by Maks et Zaros SNTE will be able to protect your server from the horde of young cheaters who try to exploit security holes through addons that are too old or poorly developed on the workshop and gmodstore.",
-        "fr": "SNTE est un script de sécurité préventif destiné à lutter contre l'utilisation de menus d'exploits sur votre serveur. Conçu à l'origine par Meepen, puis entièrement réécrit par Maks et Zaros, SNTE permettra de protéger votre serveur contre la horde de jeunes tricheurs qui tentent d'exploiter des failles de sécurité via des addons trop anciens ou mal développés disponibles sur Workshop et GModStore."
+        "en": "SNTE is a preventive security script against the use of exploit menu on your server. It detects only known exploits and attempts to trap cheaters.",
+        "fr": "SNTE est un addon de sécurité préventif destiné à empêcher l'utilisation d'un menu d'exploits sur votre serveur. Il repère uniquement les exploits connues et tentes de piégés les tricheurs."
       },
       "link": "https://github.com/YohSambre/gmod_snte",
       "media": []
